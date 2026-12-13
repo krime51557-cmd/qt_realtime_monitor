@@ -1,0 +1,7 @@
+build-*/
+*.pro.user
+*.pro.user.*
+*.o
+*.autosave
+__pycache__/
+*.csv
